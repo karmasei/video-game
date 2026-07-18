@@ -1,4 +1,4 @@
-#🎮 Madisson Vera: Ruins of Time
+# 🎮 Madisson Vera: Ruins of Time
 
 ## 📌 Descripción
 Madisson Vera: Ruins of Time es un videojuego de plataformas en 2D desarrollado con Python y Pygame. El proyecto fue creado con el objetivo de profundizar en el desarrollo de videojuegos mediante la implementación de mecánicas de movimiento, colisiones, administración de niveles y gestión de recursos multimedia.
